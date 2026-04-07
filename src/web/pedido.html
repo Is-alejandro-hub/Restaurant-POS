@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>RestaurantPOS - Toma de Pedido</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="pedido-container">
+
+        <!-- ============================================ -->
+        <!-- HEADER CON MESA Y MESERO                     -->
+        <!-- ============================================ -->
+        <div class="header pedido-header">
+            <h2 id="pedido-titulo">Mesa #? - Mesero: ?</h2>
+            <button class="btn-volver" onclick="volverAMesas()">&#8592; Volver a Mesas</button>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- PESTAÑAS DE CATEGORÍAS                       -->
+        <!-- ============================================ -->
+        <div class="tabs-container">
+            <button class="tab-btn activa" onclick="cambiarTab('platillos', this)">PLATILLOS</button>
+            <button class="tab-btn" onclick="cambiarTab('bebidas', this)">BEBIDAS</button>
+            <button class="tab-btn" onclick="cambiarTab('extras', this)">EXTRAS</button>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- CONTENIDO PRINCIPAL: PRODUCTOS + CARRITO     -->
+        <!-- ============================================ -->
+        <div class="pedido-contenido">
+
+            <!-- Panel de productos -->
+            <div class="productos-panel">
+                <div id="productos-lista" class="productos-grid">
+                    <!-- Cards de productos generadas por JavaScript -->
+                </div>
+            </div>
+
+            <!-- Panel del carrito -->
+            <div class="carrito-panel">
+                <h3>Pedido Actual</h3>
+
+                <div id="carrito-items" class="carrito-items">
+                    <p class="carrito-vacio">El carrito está vacío</p>
+                </div>
+
+                <!-- Notas especiales -->
+                <div class="notas-container">
+                    <label for="notas">Notas especiales:</label>
+                    <textarea id="notas" placeholder="Ej: sin cebolla, bien cocido..." rows="2"></textarea>
+                </div>
+
+                <!-- Totales -->
+                <div class="totales">
+                    <div class="total-row">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">$0.00</span>
+                    </div>
+                    <div class="total-row">
+                        <span>IVA (16%):</span>
+                        <span id="iva">$0.00</span>
+                    </div>
+                    <div class="total-row total-final">
+                        <span>TOTAL:</span>
+                        <span id="total">$0.00</span>
+                    </div>
+                </div>
+
+                <!-- Botones de acción -->
+                <div class="acciones-pedido">
+                    <button class="btn-enviar" onclick="enviarPedido()">
+                        ENVIAR PEDIDO A COCINA
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- MODAL DE CONFIRMACIÓN                        -->
+    <!-- ============================================ -->
+    <div id="modal-confirmacion" class="modal" style="display:none;">
+        <div class="modal-contenido">
+            <div class="modal-icono">&#10004;</div>
+            <h2>Pedido enviado a comandera</h2>
+            <p id="modal-pedido-id"></p>
+            <button class="btn-modal-ok" onclick="cerrarModal()">Aceptar</button>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        // Inicializar la página de pedido al cargar
+        inicializarPedido();
+    </script>
+</body>
+</html>

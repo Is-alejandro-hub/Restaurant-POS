@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>RestaurantPOS - Mesero</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- PANTALLA DE LOGIN (código de 4 dígitos)      -->
+    <!-- ============================================ -->
+    <div id="pantalla-login" class="pantalla activa">
+        <div class="login-container">
+            <h1>RestaurantPOS</h1>
+            <h2>Ingrese su código de mesero</h2>
+            <div class="pin-display" id="pin-display">____</div>
+            <div class="pin-pad">
+                <button class="pin-btn" onclick="agregarDigito('1')">1</button>
+                <button class="pin-btn" onclick="agregarDigito('2')">2</button>
+                <button class="pin-btn" onclick="agregarDigito('3')">3</button>
+                <button class="pin-btn" onclick="agregarDigito('4')">4</button>
+                <button class="pin-btn" onclick="agregarDigito('5')">5</button>
+                <button class="pin-btn" onclick="agregarDigito('6')">6</button>
+                <button class="pin-btn" onclick="agregarDigito('7')">7</button>
+                <button class="pin-btn" onclick="agregarDigito('8')">8</button>
+                <button class="pin-btn" onclick="agregarDigito('9')">9</button>
+                <button class="pin-btn pin-btn-clear" onclick="limpiarPin()">&#9003;</button>
+                <button class="pin-btn" onclick="agregarDigito('0')">0</button>
+                <button class="pin-btn pin-btn-enter" onclick="verificarPin()">&#10003;</button>
+            </div>
+            <p id="login-error" class="error-msg"></p>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- PANTALLA DE SELECCIÓN DE MESAS (grid 4x5)    -->
+    <!-- ============================================ -->
+    <div id="pantalla-mesas" class="pantalla">
+        <div class="header">
+            <h1>RestaurantPOS</h1>
+            <span id="nombre-mesero" class="mesero-nombre"></span>
+            <button class="btn-salir" onclick="cerrarSesion()">Salir</button>
+        </div>
+        <h2 class="subtitulo">Seleccione una mesa</h2>
+        <div class="grid-mesas" id="grid-mesas">
+            <!-- Generado dinámicamente por JavaScript -->
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

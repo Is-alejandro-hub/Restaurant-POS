@@ -1,0 +1,277 @@
+2026-04-04 00:40:10,963 [INFO] __main__: ==================================================
+2026-04-04 00:40:10,964 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 00:40:10,964 [INFO] __main__: Fecha: 2026-04-04 00:40:10
+2026-04-04 00:40:10,964 [INFO] __main__: ==================================================
+2026-04-04 00:40:10,967 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 00:40:10,967 [INFO] __main__: Configuración cargada
+2026-04-04 00:40:10,975 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 00:40:11,008 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 00:40:11,014 [INFO] database: Insertando datos iniciales...
+2026-04-04 00:40:11,021 [INFO] database: Datos iniciales insertados correctamente
+2026-04-04 00:40:11,031 [INFO] __main__: Base de datos inicializada
+2026-04-04 00:40:11,922 [INFO] impresora: Impresora conectada por usb
+2026-04-04 00:40:11,964 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 00:40:12,722 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 00:43:31,416 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 00:47:12,371 [INFO] __main__: ==================================================
+2026-04-04 00:47:12,372 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 00:47:12,374 [INFO] __main__: Fecha: 2026-04-04 00:47:12
+2026-04-04 00:47:12,374 [INFO] __main__: ==================================================
+2026-04-04 00:47:12,376 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 00:47:12,376 [INFO] __main__: Configuración cargada
+2026-04-04 00:47:12,379 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 00:47:12,380 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 00:47:12,381 [INFO] __main__: Base de datos inicializada
+2026-04-04 00:47:12,861 [INFO] impresora: Impresora conectada por usb
+2026-04-04 00:47:12,904 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 00:47:13,262 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 00:50:31,932 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 16:53:15,209 [INFO] __main__: ==================================================
+2026-04-04 16:53:15,210 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 16:53:15,211 [INFO] __main__: Fecha: 2026-04-04 16:53:15
+2026-04-04 16:53:15,211 [INFO] __main__: ==================================================
+2026-04-04 16:53:15,220 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 16:53:15,221 [INFO] __main__: Configuración cargada
+2026-04-04 16:53:15,224 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 16:53:15,226 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 16:53:15,227 [INFO] __main__: Base de datos inicializada
+2026-04-04 16:53:15,963 [INFO] impresora: Impresora conectada por usb
+2026-04-04 16:53:16,022 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 16:53:16,250 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 16:53:31,681 [ERROR] impresora: Error al imprimir: Device not found (Unable to open serial printer on COM3:
+could not open port 'COM3': FileNotFoundError(2, 'El sistema no puede encontrar el archivo especificado.', None, 2))
+2026-04-04 16:53:31,682 [INFO] impresora: Ticket guardado en C:\Proyectos\RestaurantPOS\data\tickets_pendientes.log
+2026-04-04 16:54:10,658 [ERROR] impresora: Error al imprimir: 
+2026-04-04 16:54:10,659 [INFO] impresora: Ticket guardado en C:\Proyectos\RestaurantPOS\data\tickets_pendientes.log
+2026-04-04 16:58:54,592 [INFO] __main__: Cerrando aplicación...
+2026-04-04 16:58:54,592 [INFO] impresora: Impresora desconectada
+2026-04-04 16:58:54,593 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 16:58:54,648 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:01:48,207 [INFO] __main__: ==================================================
+2026-04-04 17:01:48,208 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:01:48,209 [INFO] __main__: Fecha: 2026-04-04 17:01:48
+2026-04-04 17:01:48,209 [INFO] __main__: ==================================================
+2026-04-04 17:01:48,212 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:01:48,212 [INFO] __main__: Configuración cargada
+2026-04-04 17:01:48,217 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:01:48,219 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:01:48,220 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:01:48,712 [INFO] impresora: Impresora conectada por usb
+2026-04-04 17:01:48,754 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:01:49,024 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:02:06,224 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:02:06,225 [INFO] impresora: Impresora desconectada
+2026-04-04 17:02:06,226 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:02:06,273 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:03:36,346 [INFO] __main__: ==================================================
+2026-04-04 17:03:36,347 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:03:36,348 [INFO] __main__: Fecha: 2026-04-04 17:03:36
+2026-04-04 17:03:36,349 [INFO] __main__: ==================================================
+2026-04-04 17:03:36,350 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:03:36,351 [INFO] __main__: Configuración cargada
+2026-04-04 17:03:36,352 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:03:36,354 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:03:36,355 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:03:36,845 [INFO] impresora: Impresora conectada por usb
+2026-04-04 17:03:36,886 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:03:37,151 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:04:03,866 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:04:03,868 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:04:03,870 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:04:03,871 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:04:03,873 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:04:03,874 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:04:03,875 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:04:17,327 [ERROR] impresora: Error al imprimir: No backend available
+2026-04-04 17:04:17,328 [INFO] impresora: Ticket guardado en C:\Proyectos\RestaurantPOS\data\tickets_pendientes.log
+2026-04-04 17:11:17,913 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:11:17,913 [INFO] impresora: Impresora desconectada
+2026-04-04 17:11:17,915 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:11:17,965 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:11:21,580 [INFO] __main__: ==================================================
+2026-04-04 17:11:21,580 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:11:21,581 [INFO] __main__: Fecha: 2026-04-04 17:11:21
+2026-04-04 17:11:21,582 [INFO] __main__: ==================================================
+2026-04-04 17:11:21,584 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:11:21,585 [INFO] __main__: Configuración cargada
+2026-04-04 17:11:21,587 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:11:21,589 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:11:21,590 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:11:22,166 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:11:22,215 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:11:22,504 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:11:30,042 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:11:30,071 [ERROR] impresora: Error al imprimir: Operation not supported or unimplemented on this platform
+2026-04-04 17:11:30,073 [INFO] impresora: Ticket guardado en C:\Proyectos\RestaurantPOS\data\tickets_pendientes.log
+2026-04-04 17:11:34,348 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:11:34,349 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:11:34,351 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:11:34,352 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:11:34,354 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:11:34,355 [INFO] config_manager: Configuración guardada correctamente
+2026-04-04 17:11:34,356 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:11:51,532 [ERROR] impresora: Error al imprimir: Operation not supported or unimplemented on this platform
+2026-04-04 17:11:51,533 [INFO] impresora: Ticket guardado en C:\Proyectos\RestaurantPOS\data\tickets_pendientes.log
+2026-04-04 17:17:56,950 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:17:56,950 [INFO] root: Closing Usb connection to printer (1046, 20497)
+2026-04-04 17:17:56,952 [INFO] impresora: Impresora desconectada
+2026-04-04 17:17:56,954 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:17:57,006 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:17:57,089 [INFO] root: Closing Usb connection to printer (1046, 20497)
+2026-04-04 17:18:37,608 [INFO] __main__: ==================================================
+2026-04-04 17:18:37,608 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:18:37,610 [INFO] __main__: Fecha: 2026-04-04 17:18:37
+2026-04-04 17:18:37,611 [INFO] __main__: ==================================================
+2026-04-04 17:18:37,613 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:18:37,613 [INFO] __main__: Configuración cargada
+2026-04-04 17:18:37,616 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:18:37,618 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:18:37,619 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:18:37,630 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:18:37,630 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:18:37,804 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:18:38,525 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:18:54,185 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:20:20,117 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:21:35,287 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:21:35,287 [INFO] impresora: Impresora desconectada
+2026-04-04 17:21:35,289 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:21:35,342 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:25:04,635 [INFO] __main__: ==================================================
+2026-04-04 17:25:04,636 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:25:04,637 [INFO] __main__: Fecha: 2026-04-04 17:25:04
+2026-04-04 17:25:04,638 [INFO] __main__: ==================================================
+2026-04-04 17:25:04,639 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:25:04,639 [INFO] __main__: Configuración cargada
+2026-04-04 17:25:04,642 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:25:04,644 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:25:04,644 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:25:04,652 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:25:04,652 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:25:04,701 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:25:04,990 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:25:37,133 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:26:10,639 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:26:10,640 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:26:10,645 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:27:34,303 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:27:46,771 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:27:46,771 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:27:46,776 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:28:10,360 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:28:20,130 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:28:20,130 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:28:20,135 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:30:14,385 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:30:14,386 [INFO] impresora: Impresora desconectada
+2026-04-04 17:30:14,388 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:30:14,439 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:32:31,407 [INFO] __main__: ==================================================
+2026-04-04 17:32:31,407 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:32:31,409 [INFO] __main__: Fecha: 2026-04-04 17:32:31
+2026-04-04 17:32:31,409 [INFO] __main__: ==================================================
+2026-04-04 17:32:31,411 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:32:31,411 [INFO] __main__: Configuración cargada
+2026-04-04 17:32:31,414 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:32:31,416 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:32:31,417 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:32:31,426 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:32:31,426 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:32:31,491 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:32:31,761 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:32:48,666 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:32:56,528 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:32:56,529 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:32:56,533 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:32:56,539 [INFO] database: Pedidos eliminados tras cobro: [1, 2, 3, 5, 7, 10]
+2026-04-04 17:33:24,877 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:33:27,605 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:33:27,606 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:33:27,610 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:33:27,616 [INFO] database: Pedidos eliminados tras cobro: [4, 6, 8, 9, 11]
+2026-04-04 17:34:19,676 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:35:01,803 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:35:01,804 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:35:01,807 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:35:01,814 [INFO] database: Pedidos eliminados tras cobro: [12]
+2026-04-04 17:37:18,599 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:38:20,661 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:38:32,576 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:38:32,576 [INFO] impresora: Impresora desconectada
+2026-04-04 17:38:32,578 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:38:32,638 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:41:25,375 [INFO] __main__: ==================================================
+2026-04-04 17:41:25,376 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:41:25,377 [INFO] __main__: Fecha: 2026-04-04 17:41:25
+2026-04-04 17:41:25,378 [INFO] __main__: ==================================================
+2026-04-04 17:41:25,379 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:41:25,379 [INFO] __main__: Configuración cargada
+2026-04-04 17:41:25,382 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:41:25,384 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:41:25,384 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:41:25,393 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:41:25,393 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:41:25,453 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:41:25,716 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:41:34,520 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:41:34,521 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:41:34,528 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:41:34,532 [INFO] database: Pedidos eliminados tras cobro: [13]
+2026-04-04 17:41:38,917 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:41:38,918 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:41:38,922 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:41:38,927 [INFO] database: Pedidos eliminados tras cobro: [14]
+2026-04-04 17:42:14,443 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:42:44,981 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:42:44,981 [INFO] impresora: Impresora desconectada
+2026-04-04 17:42:44,983 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:42:45,038 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:46:28,225 [INFO] __main__: ==================================================
+2026-04-04 17:46:28,226 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:46:28,227 [INFO] __main__: Fecha: 2026-04-04 17:46:28
+2026-04-04 17:46:28,228 [INFO] __main__: ==================================================
+2026-04-04 17:46:28,230 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:46:28,230 [INFO] __main__: Configuración cargada
+2026-04-04 17:46:28,234 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:46:28,236 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:46:28,236 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:46:28,244 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:46:28,244 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:46:28,298 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:46:28,603 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:46:47,362 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:46:52,820 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:46:52,821 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:46:52,825 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:46:52,829 [INFO] database: Pedidos eliminados tras cobro: [15, 16]
+2026-04-04 17:50:31,296 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:50:31,350 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:51:26,205 [INFO] __main__: Cerrando aplicación...
+2026-04-04 17:51:26,205 [INFO] impresora: Impresora desconectada
+2026-04-04 17:51:26,207 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 17:51:26,271 [INFO] __main__: RestaurantPOS cerrado correctamente
+2026-04-04 17:55:49,873 [INFO] __main__: ==================================================
+2026-04-04 17:55:49,873 [INFO] __main__: Iniciando RestaurantPOS v1.0
+2026-04-04 17:55:49,875 [INFO] __main__: Fecha: 2026-04-04 17:55:49
+2026-04-04 17:55:49,875 [INFO] __main__: ==================================================
+2026-04-04 17:55:49,877 [INFO] config_manager: Configuración cargada desde C:\Proyectos\RestaurantPOS\data\config.ini
+2026-04-04 17:55:49,878 [INFO] __main__: Configuración cargada
+2026-04-04 17:55:49,880 [INFO] database: Conectado a base de datos: C:\Proyectos\RestaurantPOS\data\restaurante.db
+2026-04-04 17:55:49,883 [INFO] database: Tablas creadas/verificadas correctamente
+2026-04-04 17:55:49,883 [INFO] __main__: Base de datos inicializada
+2026-04-04 17:55:49,891 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:55:49,892 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:55:49,945 [INFO] __main__: Servidor web iniciado en http://192.168.100.6:8000
+2026-04-04 17:55:50,276 [INFO] __main__: Interfaz gráfica iniciada - Sistema listo
+2026-04-04 17:55:55,739 [INFO] database: Mesa 1 cancelada, pedidos eliminados: [18]
+2026-04-04 17:55:55,740 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:55:55,742 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:55:55,747 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 17:56:13,582 [INFO] database: Item cancelado: Quesadillas (detalle_id=20)
+2026-04-04 17:56:13,583 [INFO] impresora: Impresora USB encontrada: VID=0416 PID=5011
+2026-04-04 17:56:13,584 [INFO] impresora: Impresora conectada por usb_directo
+2026-04-04 17:56:13,587 [INFO] impresora: Ticket impreso correctamente
+2026-04-04 19:26:32,176 [INFO] __main__: Cerrando aplicación...
+2026-04-04 19:26:32,178 [INFO] impresora: Impresora desconectada
+2026-04-04 19:26:32,180 [INFO] database: Conexión a base de datos cerrada
+2026-04-04 19:26:32,252 [INFO] __main__: RestaurantPOS cerrado correctamente
